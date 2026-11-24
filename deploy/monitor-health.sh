@@ -52,7 +52,7 @@ fi
 
 # 5. Сервисы
 svc=""
-for s in nginx php83-php-fpm mysqld memcached crond; do
+for s in nginx php836-fpm mysqld memcached crond; do
     a=$(systemctl is-active "$s" 2>/dev/null || echo unknown)
     svc="${svc}${s}=${a} "
     if [ "$a" != "active" ]; then
