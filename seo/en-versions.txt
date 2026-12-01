@@ -1,0 +1,5 @@
+/?lng=en -> <title>Funpark Bobrovy log</title>
+/news/?lng=en -> <title>Новости</title>
+/services/?lng=en -> <title>Услуги</title>
+/raspisanie/?lng=en -> <title>Режим работы объектов</title>
+/about/?lng=en -> <title>О Фанпарке</title>

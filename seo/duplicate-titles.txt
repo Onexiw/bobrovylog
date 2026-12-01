@@ -1,0 +1,468 @@
+42	Закупки
+	https://bobrovylog.ru/tenders-ended/
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=10
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=11
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=12
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=13
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=14
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=15
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=16
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=17
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=18
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=19
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=2
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=20
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=3
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=4
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=5
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=6
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=7
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=8
+	https://bobrovylog.ru/tenders-ended/?PAGEN_1=9
+	https://bobrovylog.ru/tenders-ended/tekushchie-tendery/Закупочная процедура Р/283 от 17.06.2025 "Поставка запчастей для снегоуплотнительной техники"/
+	https://bobrovylog.ru/tenders-ended/tekushchie-tendery/Закупочная процедура Р/581&nbsp;от 04.12.2025. "Транспортные услуги, предоставление услуг спецтехники"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2020-m-godu/05.03.2020 г. Закупочная процедура № Р/157 от 03.03.2020 г. на "Поставка спецодежды, СИЗ на летний период и межсезонье"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2020-m-godu/25.06.2020 г. Закупочная процедура № Р/393 от 25.06.2020 г. на "Поставка спецодежды, СИЗ на зимний период"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2020-m-godu/28.02.2020 г. Закупочная процедура № Р/150 от 28.02.2020 г. на "Поставка фильтров для вентиляционных установок"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/05.02.2021 г. Закупочная процедура № Р/058 от 05.02.2021 г. на "Проведение испытания электрооборудования"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/11.11.2021 г. Закупочная процедура № Р/621 от 11.11.2021 г. на "Поставку питьевой воды, услуги по обслуживанию (санации) кулеров"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/11.11.2021 г. Закупочная процедура № Р/623 от 11.11.2021 г. на "Поставку расходных СИЗ согласно нормам ОТиТБ"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/17.11.2021 г. Закупочная процедура № Р/639 от 17.11.2021 г. на "Поставку топлива"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/24.02.2021 г. Закупочная процедура № Р/090 от 18.02.2021 г. на "Поставку химреактивов"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/24.02.2021 г. Закупочная процедура № Р/099 от 24.02.2021 г. на "Услуги автотранспорта (такси)"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/24.03.2021 г. Закупочная процедура № Р/162 от 24.03.2021 г. на "Поставку запчастей для снегоуплотнительной техники"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/25.02.2021 г. Закупочная процедура № Р/092 от 18.02.2021 г. на "Поставку спецодежды, СИЗ на летний период и межсезонье"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/25.03.2021 г. Закупочная процедура № Р/173 от 25.03.2021 г. на "Поставку горнолыжной спецодежды и снаряжения"/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2021-m-godu/30.08.2021 г. Закупочная процедура № Р/480 от 23.08.2021 г. на "Предоставление отчетности, разработка разрешительной документации по экологии"<br>/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2022-m-godu/25.02.2022 г. Закупочная процедура № Р/112 от 25.02.2022 г. на "Оценку технического состояния оборудования ППКД, лифтов и подъемников"/
+	https://bobrovylog.ru/tenders-ended/zakupochnaya-protsedura-ot-28-06-2023-postavka-spetsodezhdy-siz-na-zimniy-period/
+	https://bobrovylog.ru/tenders-ended/zakupochnaya-protsedura-r-089-ot-20-02-2026g-vypolnenie-stroitelno-montazhnykh-rabot-po-zamene-2-kh-/
+	https://bobrovylog.ru/tenders-ended/zakupochnaya-protsedura-r-677-ot-22-11-2024g-postavka-topliva/
+	https://bobrovylog.ru/tenders-ended/zakupochnaya-protsedura-r-ot-10-05-2023-g-postavka-gornolyzhnoy-odezhdy-i-snaryazheniya/
+	https://bobrovylog.ru/tenders-ended/zakupochnaya-protsedura-r-ot-10-05-2023-g-raboty-po-remontu-uchastka-podpornoy-steny-tekhnicheskogo-/
+	https://bobrovylog.ru/tenders-ended/zakupochnaya-protsedura-r-razrabotka-proektnykh-resheniy-po-remontu-gorizontalnogo-podruslovogo-vodo/
+28	«КИНО В ФАНПАРКЕ»
+	https://bobrovylog.ru/events/28kino-v-fanparke/
+	https://bobrovylog.ru/events/k  i no-v-fanparke/
+	https://bobrovylog.ru/events/k in o-v-fanparke/
+	https://bobrovylog.ru/events/k ino-v-fan parke/
+	https://bobrovylog.ru/events/k ino-v-fanparke/
+	https://bobrovylog.ru/events/ki n o-v-fan parke/
+	https://bobrovylog.ru/events/ki no-v-fa nparke/
+	https://bobrovylog.ru/events/ki no-v-fanparke/
+	https://bobrovylog.ru/events/kin o- v-fanp arke/
+	https://bobrovylog.ru/events/kin o-v-f an parke/
+	https://bobrovylog.ru/events/kino -v-fa nparke/
+	https://bobrovylog.ru/events/kino -v-fanparke/
+	https://bobrovylog.ru/events/kino- v-fanparke/
+	https://bobrovylog.ru/events/kino-v -f anpark e/
+	https://bobrovylog.ru/events/kino-v -fan parke/
+	https://bobrovylog.ru/events/kino-v-f  anpa  rke/
+	https://bobrovylog.ru/events/kino-v-f  anpa rke/
+	https://bobrovylog.ru/events/kino-v-f an p  ar ke/
+	https://bobrovylog.ru/events/kino-v-f anpa rke/
+	https://bobrovylog.ru/events/kino-v-f anpark  e/
+	https://bobrovylog.ru/events/kino-v-f anpark e/
+	https://bobrovylog.ru/events/kino-v-fa npar ke/
+	https://bobrovylog.ru/events/kino-v-fa-n p arke/
+	https://bobrovylog.ru/events/kino-v-fan par k e/
+	https://bobrovylog.ru/events/kino-v-fan park e/
+	https://bobrovylog.ru/events/kino-v-fanp ark e/
+	https://bobrovylog.ru/events/kino-v-fanpark e/
+	https://bobrovylog.ru/events/kino-v-fanparke/
+21	События
+	https://bobrovylog.ru/events/
+	https://bobrovylog.ru/events/i-etap-snezhnye-bobrona/
+	https://bobrovylog.ru/events/?PAGEN_1=10
+	https://bobrovylog.ru/events/?PAGEN_1=11
+	https://bobrovylog.ru/events/?PAGEN_1=12
+	https://bobrovylog.ru/events/?PAGEN_1=13
+	https://bobrovylog.ru/events/?PAGEN_1=14
+	https://bobrovylog.ru/events/?PAGEN_1=15
+	https://bobrovylog.ru/events/?PAGEN_1=16
+	https://bobrovylog.ru/events/?PAGEN_1=17
+	https://bobrovylog.ru/events/?PAGEN_1=18
+	https://bobrovylog.ru/events/?PAGEN_1=19
+	https://bobrovylog.ru/events/?PAGEN_1=2
+	https://bobrovylog.ru/events/?PAGEN_1=20
+	https://bobrovylog.ru/events/?PAGEN_1=3
+	https://bobrovylog.ru/events/?PAGEN_1=4
+	https://bobrovylog.ru/events/?PAGEN_1=5
+	https://bobrovylog.ru/events/?PAGEN_1=6
+	https://bobrovylog.ru/events/?PAGEN_1=7
+	https://bobrovylog.ru/events/?PAGEN_1=8
+	https://bobrovylog.ru/events/?PAGEN_1=9
+20	Новости
+	https://bobrovylog.ru/news/
+	https://bobrovylog.ru/news/?PAGEN_1=10
+	https://bobrovylog.ru/news/?PAGEN_1=11
+	https://bobrovylog.ru/news/?PAGEN_1=12
+	https://bobrovylog.ru/news/?PAGEN_1=13
+	https://bobrovylog.ru/news/?PAGEN_1=14
+	https://bobrovylog.ru/news/?PAGEN_1=15
+	https://bobrovylog.ru/news/?PAGEN_1=16
+	https://bobrovylog.ru/news/?PAGEN_1=17
+	https://bobrovylog.ru/news/?PAGEN_1=18
+	https://bobrovylog.ru/news/?PAGEN_1=19
+	https://bobrovylog.ru/news/?PAGEN_1=2
+	https://bobrovylog.ru/news/?PAGEN_1=20
+	https://bobrovylog.ru/news/?PAGEN_1=3
+	https://bobrovylog.ru/news/?PAGEN_1=4
+	https://bobrovylog.ru/news/?PAGEN_1=5
+	https://bobrovylog.ru/news/?PAGEN_1=6
+	https://bobrovylog.ru/news/?PAGEN_1=7
+	https://bobrovylog.ru/news/?PAGEN_1=8
+	https://bobrovylog.ru/news/?PAGEN_1=9
+20	Вопрос ответ
+	https://bobrovylog.ru/qna/
+	https://bobrovylog.ru/qna/?PAGEN_1=10
+	https://bobrovylog.ru/qna/?PAGEN_1=11
+	https://bobrovylog.ru/qna/?PAGEN_1=12
+	https://bobrovylog.ru/qna/?PAGEN_1=13
+	https://bobrovylog.ru/qna/?PAGEN_1=14
+	https://bobrovylog.ru/qna/?PAGEN_1=15
+	https://bobrovylog.ru/qna/?PAGEN_1=16
+	https://bobrovylog.ru/qna/?PAGEN_1=17
+	https://bobrovylog.ru/qna/?PAGEN_1=18
+	https://bobrovylog.ru/qna/?PAGEN_1=19
+	https://bobrovylog.ru/qna/?PAGEN_1=2
+	https://bobrovylog.ru/qna/?PAGEN_1=20
+	https://bobrovylog.ru/qna/?PAGEN_1=3
+	https://bobrovylog.ru/qna/?PAGEN_1=4
+	https://bobrovylog.ru/qna/?PAGEN_1=5
+	https://bobrovylog.ru/qna/?PAGEN_1=6
+	https://bobrovylog.ru/qna/?PAGEN_1=7
+	https://bobrovylog.ru/qna/?PAGEN_1=8
+	https://bobrovylog.ru/qna/?PAGEN_1=9
+20	Услуги
+	https://bobrovylog.ru/services/
+	https://bobrovylog.ru/services/?PAGEN_1=10
+	https://bobrovylog.ru/services/?PAGEN_1=11
+	https://bobrovylog.ru/services/?PAGEN_1=12
+	https://bobrovylog.ru/services/?PAGEN_1=13
+	https://bobrovylog.ru/services/?PAGEN_1=14
+	https://bobrovylog.ru/services/?PAGEN_1=15
+	https://bobrovylog.ru/services/?PAGEN_1=16
+	https://bobrovylog.ru/services/?PAGEN_1=17
+	https://bobrovylog.ru/services/?PAGEN_1=18
+	https://bobrovylog.ru/services/?PAGEN_1=19
+	https://bobrovylog.ru/services/?PAGEN_1=2
+	https://bobrovylog.ru/services/?PAGEN_1=20
+	https://bobrovylog.ru/services/?PAGEN_1=3
+	https://bobrovylog.ru/services/?PAGEN_1=4
+	https://bobrovylog.ru/services/?PAGEN_1=5
+	https://bobrovylog.ru/services/?PAGEN_1=6
+	https://bobrovylog.ru/services/?PAGEN_1=7
+	https://bobrovylog.ru/services/?PAGEN_1=8
+	https://bobrovylog.ru/services/?PAGEN_1=9
+14	«ЗЕЛЕНЫЙ АМФИТЕАТР»
+	https://bobrovylog.ru/events/z elenyy-amfiteatr/
+	https://bobrovylog.ru/events/ze lenyy-am fite atr/
+	https://bobrovylog.ru/events/ze lenyy-am fiteatr/
+	https://bobrovylog.ru/events/ze lenyy-amfiteat r/
+	https://bobrovylog.ru/events/zel  enyy-am fiteatr/
+	https://bobrovylog.ru/events/zel en y y-amfiteatr-/
+	https://bobrovylog.ru/events/zelen yy-amfiteatr/
+	https://bobrovylog.ru/events/zelenyy - amfiteatr/
+	https://bobrovylog.ru/events/zelenyy -amfiteatr/
+	https://bobrovylog.ru/events/zelenyy- amfiteatr/
+	https://bobrovylog.ru/events/zelenyy-amf iteatr/
+	https://bobrovylog.ru/events/zelenyy-amfite atr/
+	https://bobrovylog.ru/events/zelenyy-amfitea tr/
+	https://bobrovylog.ru/events/zelenyy-amfiteatr/
+9	«ЭКОМАНИЯ»
+	https://bobrovylog.ru/events/e komaniya-/
+	https://bobrovylog.ru/events/ek omaniya-/
+	https://bobrovylog.ru/events/eko maniya-/
+	https://bobrovylog.ru/events/e ko-shkola-/
+	https://bobrovylog.ru/events/eko - shkola-/
+	https://bobrovylog.ru/events/eko -shkola-/
+	https://bobrovylog.ru/events/eko- shkola-/
+	https://bobrovylog.ru/events/eko-shkola-/
+	https://bobrovylog.ru/events/eko-shkola-na-vershine-k1-/
+9	«ВЫСОТА ЭМОЦИЙ» на вершине К1
+	https://bobrovylog.ru/events/v ysota-emotsiy-na-vershine-k1/
+	https://bobrovylog.ru/events/vy sota-emotsiy-na-vershine-k1/
+	https://bobrovylog.ru/events/vys ota-emotsiy-na-vershine-k1/
+	https://bobrovylog.ru/events/vysota -emotsiy-na-vershine-k1/
+	https://bobrovylog.ru/events/vysota- emotsiy-na-vershine-k1/
+	https://bobrovylog.ru/events/vysota-emotsiy -na-vershine-k1/
+	https://bobrovylog.ru/events/vysota-emotsiy- na-vershine-k1/
+	https://bobrovylog.ru/events/vysota-emotsiy-na-vershine -k1/
+	https://bobrovylog.ru/events/vysota-emotsiy-na-vershine-k1/
+9	"Зеленый амфитеатр"
+	https://bobrovylog.ru/events/z ele nyy- amfit eatr/
+	https://bobrovylog.ru/events/ze le  n yy- a m fit  eatr/
+	https://bobrovylog.ru/events/zele ny y-a mfi t eatr/
+	https://bobrovylog.ru/events/zelenyy-amfiteatr./
+	https://bobrovylog.ru/events/zelenyy-amfiteatr1/
+	https://bobrovylog.ru/events/zelenyy-amfiteatr2/
+	https://bobrovylog.ru/events/zele n  yy-a  mfit   etar/
+	https://bobrovylog.ru/events/zel enyy   -a  m  it e  atr/
+	https://bobrovylog.ru/events/zаelааeа nyy-aаmfiаteаatr/
+7	Масленичный разгуляй
+	https://bobrovylog.ru/events/maslenichnyy-razgulyay-2012/
+	https://bobrovylog.ru/events/maslenichnyy-razgulyay-2013/
+	https://bobrovylog.ru/events/maslenichnyy-razgulyay-2014/
+	https://bobrovylog.ru/events/maslenichnyy-razgulyay-2015/
+	https://bobrovylog.ru/events/maslenichnyy-razgulyay-2016/
+	https://bobrovylog.ru/events/maslenichnyy-razgulyay-2018/
+	https://bobrovylog.ru/events/maslenichnyy-razgulyay-2020/
+6	Зимний Горнолужник
+	https://bobrovylog.ru/events/zimniy-gornoluzhnik-2013/
+	https://bobrovylog.ru/events/zimniy-gornoluzhnik-2015/
+	https://bobrovylog.ru/events/zimniy-gornoluzhnik-2016/
+	https://bobrovylog.ru/events/zimniy-gornoluzhnik-2017/
+	https://bobrovylog.ru/events/zimniy-gornoluzhnik-2019/
+	https://bobrovylog.ru/events/zimniy-gornoluzhnik-2020/
+5	FUN CUP III этап
+	https://bobrovylog.ru/events/fu n-cup -iii-et    ap/
+	https://bobrovylog.ru/events/fun - cu p-iii-etap/
+	https://bobrovylog.ru/events/fun -cup-iii-etap/
+	https://bobrovylog.ru/events/fun-cup-iii-etap/
+	https://bobrovylog.ru/events/fun-cup-iii-etap-2013/
+5	«ВЫСОТА 517»
+	https://bobrovylog.ru/events/vys ota-517-/
+	https://bobrovylog.ru/events/vyso t a-517-/
+	https://bobrovylog.ru/events/vysota-517-/
+	https://bobrovylog.ru/events/vysota-517/
+	https://bobrovylog.ru/news/vysota-517/
+4	2 января: Снежные выходные
+	https://bobrovylog.ru/events/2-y anvarya-sne zhnye-vykh o dnye/
+	https://bobrovylog.ru/events/2-yanvarya-s   nezhnye-vyk hodnye/
+	https://bobrovylog.ru/events/2-yanvarya-snezhnye-vykhod nye/
+	https://bobrovylog.ru/events/snezhnye-vykhodnye/
+4	3 января: Снежные выходные
+	https://bobrovylog.ru/events/3-yan   arya-sne  zhnye-vykhodnye/
+	https://bobrovylog.ru/events/3-ya nvarya-sn  ezhnye-vy khodn ye/
+	https://bobrovylog.ru/events/3-yanvarya-snezhnye-vykhodny e/
+	https://bobrovylog.ru/events/3-yanvarya-snezhnye-vykhodnye/
+4	4 января: Снежные выходные
+	https://bobrovylog.ru/events/4-y anv arya-snezhnye-vykhodnye/
+	https://bobrovylog.ru/events/4-yanv ary a-snezhn ye-vykhodnye/
+	https://bobrovylog.ru/events/4-yanvarya-snezhnye-vykhodnye/
+	https://bobrovylog.ru/events/4-yanv мa  rya-sn ezh n   ye-vykhodnye/
+4	5 января: Снежные выходные
+	https://bobrovylog.ru/events/5-ya  nvarya-sne  zhnye-vyk  hodnye/
+	https://bobrovylog.ru/events/5-yanvar ya-sn ezhnye-vyk hodnye/
+	https://bobrovylog.ru/events/5-yanvarya-s nez     hnye-vykhodnye/
+	https://bobrovylog.ru/events/5-yanvarya-snezhnye-vykhodnye/
+4	6 января: Снежные выходные
+	https://bobrovylog.ru/events/6-y anv arya-sn ezh ny e-v ykhod  nye/
+	https://bobrovylog.ru/events/6-yanva r ya-snezhnye-vykhodnye/
+	https://bobrovylog.ru/events/6-yanvarya-snezhn ye-vy  khodnye/
+	https://bobrovylog.ru/events/6-yanvarya-snezhnye-vykhodnye/
+4	7 января: Снежные выходные
+	https://bobrovylog.ru/events/7-yanv   arya-snezhnye-/
+	https://bobrovylog.ru/events/7-yan varya-snezhnye-  vy k hod/
+	https://bobrovylog.ru/events/7-yanvarya-snez hnye-vyk hodnye/
+	https://bobrovylog.ru/events/7-yanvarya-snezhnye-vykhodnye/
+4	Деды Морозы&Снегурки (горнолыжно-сноубордический флеш-моб)
+	https://bobrovylog.ru/events/dedy-morozy-snegurki-gorn olyzhno-snoubordicheskiy-flesh-mob/
+	https://bobrovylog.ru/events/dedy-morozy-snegurki-gornolyzhno-snoubordicheskiy-flesh-mob/
+	https://bobrovylog.ru/events/dedy-morozy-snegurki-gornolyzhno-snoubordicheskiy-flesh-mob-2014/
+	https://bobrovylog.ru/events/dedy-morozy-snegurki-gornolyzhno-snoubordicheskiy-flesh-mob-2019/
+4	FUN CUP I этап
+	https://bobrovylog.ru/events/f un-  cup- i-e ta   p/
+	https://bobrovylog.ru/events/fu n-cup -i-eta p/
+	https://bobrovylog.ru/events/fun-cup-i-e tap/
+	https://bobrovylog.ru/events/poka-zima-fun-cup-i-etap/
+4	FUN CUP II этап
+	https://bobrovylog.ru/events/fu   n-cu p-i  i-eta p/
+	https://bobrovylog.ru/events/fu  n -cu p-ii- etap/
+	https://bobrovylog.ru/events/fun-cup-ii-et ap/
+	https://bobrovylog.ru/events/fun-cup-ii-etap/
+4	Летний Горнолужник
+	https://bobrovylog.ru/events/letniy-gornoluzhnik/
+	https://bobrovylog.ru/events/letniy-gornoluzhnik-2015/
+	https://bobrovylog.ru/events/letniy-gornoluzhnik-2017/
+	https://bobrovylog.ru/events/letniy-gornoluzhnik-2018/
+4	Открытие новогодней Ёлки!
+	https://bobrovylog.ru/events/o tkr ytie -n o v og o dn ey- yel ki/
+	https://bobrovylog.ru/events/otkry tie-n ovo god   ney-ye lki/
+	https://bobrovylog.ru/events/otkrytie-novogod ney-yelki/
+	https://bobrovylog.ru/events/otkrytie-novogodney-yelki/
+4	Skipong battle
+	https://bobrovylog.ru/events/sk ip o ng -ba t tl e/
+	https://bobrovylog.ru/events/skip  on g-ba t tl e/
+	https://bobrovylog.ru/events/skipong-ba ttle/
+	https://bobrovylog.ru/events/skipong-battle/
+3	8 января: Снежные выходные
+	https://bobrovylog.ru/events/8-ya  nv a  rya-sne zhnye -vykho dnye/
+	https://bobrovylog.ru/events/8-yanvary a  -sn ezh  nye-vykhod nye/
+	https://bobrovylog.ru/events/8-yanvarya-snezhnye-vykhodnye/
+3	Фестиваль «Кухни народов мира»
+	https://bobrovylog.ru/events/festival-kukhni-narodov-mira-2012/
+	https://bobrovylog.ru/events/festival-kukhni-narodov-mira-2015/
+	https://bobrovylog.ru/events/festival-kukhni-narodov-mira-2016/
+3	FunCup II этап
+	https://bobrovylog.ru/events/funcup-ii-etap-2017/
+	https://bobrovylog.ru/events/funcup-ii-etap-2018/
+	https://bobrovylog.ru/news/funcup-ii-etap/
+3	Игры нашего двора
+	https://bobrovylog.ru/events/igry- nas hego-d  vora/
+	https://bobrovylog.ru/events/igry-nashego-dvora-2013/
+	https://bobrovylog.ru/news/igry-nashego-dvora/
+3	Летний горнолужник
+	https://bobrovylog.ru/events/letniy-gornoluzhnik-2012/
+	https://bobrovylog.ru/events/letniy-gornoluzhnik-2013/
+	https://bobrovylog.ru/events/letniy-gornoluzhnik-2014/
+3	Масленица в Бобровом логе
+	https://bobrovylog.ru/events/m  asle n it sa -v-b obrovom-loge/
+	https://bobrovylog.ru/events/masle nit sa-v-bobrovo m-log e/
+	https://bobrovylog.ru/events/masleni tsa-v-bob rovom-logu/
+3	Учимся кататься на коньках
+	https://bobrovylog.ru/events/uch im sya-katatsya-na-konkakh/
+	https://bobrovylog.ru/events/uchim sya-katatsya-na-konkakh/
+	https://bobrovylog.ru/events/uchimsya-kat atsya-na-konkakh/
+3	World Snow Day (FIS) / Всемирный день снега
+	https://bobrovylog.ru/events/world-snow-day-fis-vsemirnyy-den-snega/
+	https://bobrovylog.ru/events/world-snow-day-fis-vsemirnyy-den-snega-2018/
+	https://bobrovylog.ru/events/world-snow-day-fis-vsemirnyy-den-snega-2020/
+2	Фанпарк Бобровый лог
+	https://bobrovylog.ru/
+	https://bobrovylog.ru/karta/
+2	Семейный фестиваль «ИГРЫ НАШЕГО ДВОРА»
+	https://bobrovylog.ru/events/12-iyunya-semeynyy-festival-igry-nashego-dvora/
+	https://bobrovylog.ru/events/semeynyy-festival-igry-nashego-dvora/
+2	Art Day на вершине К1 уже в эти выходные!
+	https://bobrovylog.ru/events/art-day-na-vershine-k1- uzhe-v-eti-vykhodnye/
+	https://bobrovylog.ru/events/art-day-na-vershine-k1-uzhe-v-eti-vykhodnye/
+2	Интерактивный спектакль «Бобровый лес: Хранители времён»
+	https://bobrovylog.ru/events/bobrovyy-les-khraniteli-vremen/
+	https://bobrovylog.ru/events/interaktivnyy-spektakl-bobrovyy-les-khraniteli-vremen/
+2	«Бобровый лес: Ошибки Новогодних Желаний...»
+	https://bobrovylog.ru/events/-bobrovyy-les-oshibki-novogodnikh-  zhelaniy-/
+	https://bobrovylog.ru/events/-bobrovyy-les-oshibki-novogodnikh-zhelaniy-/
+2	Большой КОННЕКТ х ТАЙГАСТРО
+	https://bobrovylog.ru/events/bolshoy-konnekt-kh-taygastro/
+	https://bobrovylog.ru/news/bolshoy-konnekt-kh-taygastro/
+2	День БОБРА
+	https://bobrovylog.ru/events/den-bobra-2012/
+	https://bobrovylog.ru/events/den-bobra-2013/
+2	День Бобра
+	https://bobrovylog.ru/events/den-bobra-2015/
+	https://bobrovylog.ru/events/den-bobra-2016/
+2	День спорта и отдыха
+	https://bobrovylog.ru/events/den-sporta-i-otdykha-2013/
+	https://bobrovylog.ru/events/den-sporta-i-otdykha-2014/
+2	День защиты детей
+	https://bobrovylog.ru/events/den-zashchity-detey/
+	https://bobrovylog.ru/events/den-zashchity-detey1/
+2	Детский литературный театр. «Моя Вообразилия».
+	https://bobrovylog.ru/events/detskiy-literaturnyy-teatr-moya-voobraziliya-/
+	https://bobrovylog.ru/news/detskiy-literaturnyy-teatr-moya-voobraziliya-/
+2	Детский литературный театр. «Как отважная Айяна к Солнцу ходила»
+	https://bobrovylog.ru/events/detskiy-literaturnyy-teatr-moya-voobraziliya/
+	https://bobrovylog.ru/news/detskiy-literaturnyy-teatr-moya-voobraziliya/
+2	«ЭТНО-ДЕНЬ» на вершине К1
+	https://bobrovylog.ru/events/etno-den-na-vershine-k1/
+	https://bobrovylog.ru/events/vysota-e motsiy-na-ver shine-k1/
+2	Фестиваль лета и музыки SUNSET
+	https://bobrovylog.ru/events/festival-leta-i-muzyki-sunset/
+	https://bobrovylog.ru/news/festival-leta-i-muzyki-sunset/
+2	Фестиваль Mom’s Bazaar
+	https://bobrovylog.ru/events/festival-mom-s-bazaar-/
+	https://bobrovylog.ru/events/festival-mom-s-bazaar/
+2	Фестиваль уличного кино
+	https://bobrovylog.ru/events/festival-ulichnogo-kino/
+	https://bobrovylog.ru/news/festival-ulichnogo-kino/
+2	Fun Art Day
+	https://bobrovylog.ru/events/fun-art-day/
+	https://bobrovylog.ru/events/fun-art-day-2017/
+2	I этап: Снежные бобронавты по горным лыжам 8-13 лет
+	https://bobrovylog.ru/events/i-etap-snezhn ye-bob  ronavty-po-go    rny m -lyzh  am-8-13-let/
+	https://bobrovylog.ru/events/i-etap-s м nez hn ye-bob  ronavt y-po-gornym- lyz ha m-8-13-let/
+2	I этап: Снежные бобронавты по сноуборду
+	https://bobrovylog.ru/events/i-eta p-snezhnye-bobronavty-po-snoubordu/
+	https://bobrovylog.ru/events/i-etap-snezhnye-bobronavty-po-snoubordu/
+2	I этап: Снежные бобронавты по сноуборду 4-13 лет
+	https://bobrovylog.ru/events/i-etap-snez hn ye-b obr  ona vty- po -sn o ub or d u-4-1 3-let/
+	https://bobrovylog.ru/events/i-etap-snezhnye-b  obronavty-po-snoubo    rdu-4-13-let/
+2	II этап: Снежные бобронавты по горным лыжам 4-7 лет
+	https://bobrovylog.ru/events/ii-eta p-snez hnye -bobronavty-po-gornym-ly zham-4 -7-let/
+	https://bobrovylog.ru/events/ii-etap-snezhny e-bobronavt y-po-gorny m -lyzham-4-7-let/
+2	II этап: Снежные бобронавты по горным лыжам 8-13 лет
+	https://bobrovylog.ru/events/ii-etap-s nezhny e-bo bron avty-po-gorn ym-lyz ham-8-1  3-let/
+	https://bobrovylog.ru/events/iii-etap-snezhnye-bobronavty-po-gornym-lyzham-8-13-let/
+2	II этап: Снежные бобронавты по сноуборду
+	https://bobrovylog.ru/events/ii-etap-snezhnye-bobronavty-po-snoubordu/
+	https://bobrovylog.ru/events/snezhnye-bobronavty-po-gornym-lyzham/
+2	II этап: Снежные бобронавты по сноуборду 4-13 лет
+	https://bobrovylog.ru/events/ii-etap-snezhnye-bobronavty-po-snoubordu-4-13-let/
+	https://bobrovylog.ru/events/ii-etap-snezh nye-bo bronavty- po-s noubordu-4 3-let/
+2	III этап: Снежные бобронавты по горным лыжам 4-7 лет
+	https://bobrovylog.ru/events/iii-etap-sne zhnye-bobron avty- po-gornym- ly  ham-4 -7-let/
+	https://bobrovylog.ru/events/iii-etap- snezhnye-b obronav ty-po-gor nym-lyz ham-4-7 -let/
+2	Концерт Камерного оркестра «Музыка Победы»
+	https://bobrovylog.ru/events/kon tsert-kamerno go-orkest ra-muzy ka-pobed y-/
+	https://bobrovylog.ru/events/kontsert-kamernogo-orkestra-muzyka-pobedy-/
+2	Кубок FUN CUP I этап
+	https://bobrovylog.ru/events/kubok-fun-cup-i-etap/
+	https://bobrovylog.ru/events/kubok-fun-cup-i-etap-2012/
+2	Летний Weekend
+	https://bobrovylog.ru/events/letniy-weekend-2013/
+	https://bobrovylog.ru/events/letniy-weekend-2015/
+2	Mom`s Bazaar. Большой семейный фестиваль
+	https://bobrovylog.ru/events/mom-s-bazaar- bolshoy-semeynyy-festival!/
+	https://bobrovylog.ru/events/mom-s-bazaar-bolshoy-semeynyy-festival/
+2	«Музыка Победы» прозвучит в Фанпарке «Бобровый лог»
+	https://bobrovylog.ru/events/muzyka-pobedy-prozvuchit-v-fanparke-bobrovyy-log/
+	https://bobrovylog.ru/news/muzyka-pobedy-prozvuchit-v-fanparke-bobrovyy-log/
+2	Снежные бобронавты I этап
+	https://bobrovylog.ru/events/snezhnye-bobronavty-i-etap-2016/
+	https://bobrovylog.ru/events/snezhnye-bobronavty-i-etap-2017/
+2	Снежные бобронавты III этап
+	https://bobrovylog.ru/events/snezhnye-bobronavty-iii-etap-2018/
+	https://bobrovylog.ru/events/snezhnye-bobronavty-iii-etap-2019/
+2	Снежный weekend
+	https://bobrovylog.ru/events/snezhnyy-weekend-2012/
+	https://bobrovylog.ru/events/snezhnyy-weekend-2013/
+2	Высота 517
+	https://bobrovylog.ru/events/ta -51 7/
+	https://bobrovylog.ru/events/vy sota- 5 17/
+2	XII семейный фестиваль «Игры нашего двора»
+	https://bobrovylog.ru/events/xii-semeynyy-festival-igry-nashego-dvora/
+	https://bobrovylog.ru/news/xii-semeynyy-festival-igry-nashego-dvora/
+2	Собирай друзей – вместе катать дешевле!
+	https://bobrovylog.ru/news/sobiray-druzey-vmeste-katat-deshevle-/
+	https://bobrovylog.ru/news/sobiray-druzey-vmeste-katat-deshevle/
+2	08.09.2015 г - Закупочная процедура № Р-15/312 на "Выполнение работ по текущему ремонту декоративного кирпичного ограждения по адресу: г. Красноярск ул. Копылова, 2а"
+	https://bobrovylog.ru/tenders-ended/closed-2015-08/08-09-2015-g-zakupochnaya-protsedura-r-15-312-na-vypolnenie-rabot-po-tekushchemu-remontu-dekorativn2/
+	https://bobrovylog.ru/tenders-ended/closed-2015-09/08-09-2015-g-zakupochnaya-protsedura-r-15-312-na-vypolnenie-rabot-po-tekushchemu-remontu-dekorativno/
+2	08.09.2015 г - Закупочная процедура № Р-15/313 на "Выполнение работ по текущему ремонту помещений» по адресу: г. Красноярск ул. Копылова, 2а"
+	https://bobrovylog.ru/tenders-ended/closed-2015-08/08-09-2015-g-zakupochnaya-protsedura-r-15-313-na-vypolnenie-rabot-po-tekushchemu-remontu-pomeshchen2/
+	https://bobrovylog.ru/tenders-ended/closed-2015-09/08-09-2015-g-zakupochnaya-protsedura-r-15-313-na-vypolnenie-rabot-po-tekushchemu-remontu-pomeshcheni/
+2	11.12.2015г. Закупочная процедура № Р-15/523-1 от 11.12.2015г. на "Оказание услуг по стирке"
+	https://bobrovylog.ru/tenders-ended/closed-2015-12/11-12-2015g-zakupochnaya-protsedura-r-15-523-1-ot-11-12-2015g-na-okazanie-uslug-po-stirk2/
+	https://bobrovylog.ru/tenders-ended/closed-2015-12/11-12-2015g-zakupochnaya-protsedura-r-15-523-1-ot-11-12-2015g-na-okazanie-uslug-po-stirke/
+2	05.02.2016г. Закупочная процедура № Р-16/118 от 05.02.2016 г. на "Услуги танцевального сопровождения мероприятий"
+	https://bobrovylog.ru/tenders-ended/closed-2016-02/05-02-2016g-zakupochnaya-protsedura-r-16-118-ot-05-02-2016-g-na-uslugi-tantsevalnogo-soprovozhdeniy2/
+	https://bobrovylog.ru/tenders-ended/closed-2016-02/05-02-2016g-zakupochnaya-protsedura-r-16-118-ot-05-02-2016-g-na-uslugi-tantsevalnogo-soprovozhdeniya/
+2	04.03.2016г. Закупочная процедура № Р-16/251 от 04.03.2016 г. на "Услуги по разработке проекта «Реконструкция и перенос аттракциона «Высотный город"
+	https://bobrovylog.ru/tenders-ended/closed-2016-04/04-03-2016g-zakupochnaya-protsedura-r-16-251-ot-04-03-2016-g-na-uslugi-po-razrabotke-proekta-rekons2/
+	https://bobrovylog.ru/tenders-ended/closed-2016-05/04-03-2016g-zakupochnaya-protsedura-r-16-251-ot-04-03-2016-g-na-uslugi-po-razrabotke-proekta-rekonst/
+2	15.04.2016г. Закупочная процедура № Р-16/406-1 от 15.04.2016 г. на "Услуги по обеспечению безопасности в ПК "Мираж"
+	https://bobrovylog.ru/tenders-ended/closed-2016-05/15-04-2016g-zakupochnaya-protsedura-r-16-406-1-ot-15-04-2016-g-na-uslugi-po-obespecheniyu-bezopasno2/
+	https://bobrovylog.ru/tenders-ended/closed-2016-06/15-04-2016g-zakupochnaya-protsedura-r-16-406-1-ot-15-04-2016-g-na-uslugi-po-obespecheniyu-bezopasnos/
+2	15.04.2016г. Закупочная процедура № Р-16/406-2 от 15.04.2016 г. на "Услуги чистки акватории бассейна ПК "Мираж", водной горки, подкачка надувного оборудования"
+	https://bobrovylog.ru/tenders-ended/closed-2016-05/15-04-2016g-zakupochnaya-protsedura-r-16-406-2-ot-15-04-2016-g-na-uslugi-chistki-akvatorii-basseyna2/
+	https://bobrovylog.ru/tenders-ended/closed-2016-06/15-04-2016g-zakupochnaya-protsedura-r-16-406-2-ot-15-04-2016-g-na-uslugi-chistki-akvatorii-basseyna-/
+2	19.04.2016г. Закупочная процедура № Р-16/425 от 19.04.2016 г. на "Услуги по техническому освидетельствованию лифтов, автоподъемников, крана"
+	https://bobrovylog.ru/tenders-ended/closed-2016-05/19-04-2016g-zakupochnaya-protsedura-r-16-425-ot-19-04-2016-g-na-uslugi-po-tekhnicheskomu-osvidetels2/
+	https://bobrovylog.ru/tenders-ended/closed-2016-05/19-04-2016g-zakupochnaya-protsedura-r-16-425-ot-19-04-2016-g-na-uslugi-po-tekhnicheskomu-osvidetelst/
+2	25.04.2016г. Закупочная процедура № Р-16/444 от 25.04.2016 г. на "Эксплуатационные испытания электрооборудования"
+	https://bobrovylog.ru/tenders-ended/closed-2016-05/25-04-2016g-zakupochnaya-protsedura-r-16-444-ot-25-04-2016-g-na-ekspluatatsionnye-ispytaniya-elektr2/
+	https://bobrovylog.ru/tenders-ended/closed-2016-05/25-04-2016g-zakupochnaya-protsedura-r-16-444-ot-25-04-2016-g-na-ekspluatatsionnye-ispytaniya-elektro/
+2	15.03.2016г. Закупочная процедура № Р-16/282 от 15.03.2016 г. на "Выбор арендатора нежилого помещения, расположенного на территории Фанпарка "Бобровый лог"
+	https://bobrovylog.ru/tenders-ended/closed-2016-06/15-03-2016g-zakupochnaya-protsedura-r-16-282-ot-15-03-2016-g-na-vybor-arendatora-nezhilogo-pomeshch2/
+	https://bobrovylog.ru/tenders-ended/closed-2016-07/15-03-2016g-zakupochnaya-protsedura-r-16-282-ot-15-03-2016-g-na-vybor-arendatora-nezhilogo-pomeshche/
+2	07.02.2017г. Закупочная процедура № Р-17/139 от 06.02.2017 г. на "Услуги по перевозки персонала (такси)"
+	https://bobrovylog.ru/tenders-ended/closed-2017-02/07-02-2017g-zakupochnaya-protsedura-r-17-139-ot-06-02-2017-g-na-uslugi-po-perevozki-personala-taksi-/
+	https://bobrovylog.ru/tenders-ended/closed-2017-02/07-02-2017g-zakupochnaya-protsedura-r-17-139-ot-06-02-2017-g-na-uslugi-po-perevozki-personala-taksi2/
+2	Закупочная процедура Р/187 от 02.04.2024г. на "Поставку прожекторов, опор, кронштейнов и анкерных групп для спортивного освещения трассы №2"
+	https://bobrovylog.ru/tenders-ended/tekushchie-tendery/zakupochnaya-protsedura-r-187-ot-02-04-2024g-na-postavka-prozhektorov-opor-kronshteynov-i-ankernykh-/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2024-m-godu/zakupochnaya-protsedura-r-187-ot-02-04-2024g-na-postavku-prozhektorov-opor-kronshteynov-i-ankernykh-/
+2	Закупочная процедура Р/506 от 03.09.2024г. "Приобретение расходных материалов, основных средств подменного фонда и переход на ip телефонию"
+	https://bobrovylog.ru/tenders-ended/tekushchie-tendery/zakupochnaya-protsedura-r-506-ot-03-09-2024g-priobretenie-raskhodnykh-materialov-osnovnykh-sredstv-p/
+	https://bobrovylog.ru/tenders-ended/tendery-zavershennye-v-2024-m-godu/priobretenie-raskhodnykh-materialov-osnovnykh-sredstv-podmennogo-fonda-i-perekhod-na-ip-telefoniyu/

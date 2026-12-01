@@ -1,0 +1,5 @@
+/favicon.ico: 200 image/x-icon
+/apple-touch-icon.png: 404 text/html
+/site.webmanifest: 404 text/html; charset=UTF-8
+/news/rss/: 200 text/html; charset=UTF-8
+/bitrix/rss.php?TYPE=rss2&amp;IID=4: 200 text/xml;charset=UTF-8

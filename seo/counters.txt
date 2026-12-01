@@ -1,0 +1,20 @@
+=== Yandex Metrika ===
+mc.yandex.ru/metrika/tag.js
+mc.yandex.ru/watch/54361693
+ym(54361693
+
+=== Top.Mail.Ru ===
+top-fwz1.mail.ru/counter?id=3788617;js=na
+top-fwz1.mail.ru/js/code.js
+_tmr.push({id: "3788617"
+
+=== bitrix.info ===
+bitrix.info/ba.js
+
+=== GA/GTM (если есть) ===
+g-12
+g-512
+g-6
+g-na
+g-responsive
+(пусто = нет)
