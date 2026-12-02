@@ -1,5 +1,5 @@
 SERVER: bobrovylog.ru / 62.213.48.144
-DATE:   02.12.2026 16:15 +07
+DATE:   02.12.2026 16:47 +07
 OS:     CentOS Linux release 7.9.2009 (Core)
 
 $ systemctl is-active fail2ban
@@ -13,29 +13,38 @@ Status
 |- Number of jail:	4
 `- Jail list:	nginx-botsearch, nginx-http-auth, nginx-limit-req, sshd
 
+$ grep -n '^ignoreip' /etc/fail2ban/jail.d/dsh.local
+8:ignoreip = 127.0.0.1/8 ::1 62.213.48.144 62.213.36.0/24 62.213.61.0/24
+
 $ fail2ban-client status nginx-limit-req
 Status for the jail: nginx-limit-req
 |- Filter
 |  |- Currently failed:	1
-|  |- Total failed:	28
+|  |- Total failed:	141
 |  `- File list:	/var/log/nginx/error.log /var/log/nginx/stage_ssl_error.log /var/log/nginx/prodcheck_error.log /var/log/nginx/market_error.log /var/log/nginx/stage_error.log /var/log/nginx/default_error.log
 `- Actions
    |- Currently banned:	0
-   |- Total banned:	1
+   |- Total banned:	2
    `- Banned IP list:	
 
 $ nginx -T 2>/dev/null | grep -E 'limit_req_zone|limit_conn_zone|limit_req_status|limit_req zone|limit_conn conn_ip'
-    limit_req_zone $binary_remote_addr zone=req_ip:10m rate=20r/s;
+    limit_req_zone $binary_remote_addr zone=req_dyn:10m rate=80r/s;
     limit_conn_zone $binary_remote_addr zone=conn_ip:10m;
     limit_req_status 429;
-    limit_req zone=req_ip burst=40 nodelay;
-    limit_conn conn_ip 40;
-    limit_req zone=req_ip burst=40 nodelay;
-    limit_conn conn_ip 40;
-    limit_req zone=req_ip burst=40 nodelay;
-    limit_conn conn_ip 40;
-    limit_req zone=req_ip burst=40 nodelay;
-    limit_conn conn_ip 40;
+    limit_req zone=req_dyn burst=160 nodelay;
+    limit_conn conn_ip 100;
+    limit_req zone=req_dyn burst=160 nodelay;
+    limit_conn conn_ip 100;
+    limit_req zone=req_dyn burst=160 nodelay;
+    limit_conn conn_ip 100;
+    limit_req zone=req_dyn burst=160 nodelay;
+    limit_conn conn_ip 100;
+
+$ grep -n 'pm.max_children' /opt/php-8.3.37/etc/php-fpm.d/www.conf
+82:;   static  - a fixed number (pm.max_children) of child processes;
+86:;             pm.max_children      - the maximum number of children that can
+99:;             pm.max_children           - the maximum number of children that
+115:pm.max_children = 25
 
 $ firewall-cmd --list-all
 public (active)
@@ -57,32 +66,29 @@ $ sysctl net.ipv4.tcp_syncookies net.ipv4.conf.all.rp_filter
 net.ipv4.tcp_syncookies = 1
 net.ipv4.conf.all.rp_filter = 1
 
---- нагрузочный тест ---
-$ ab -n 800 -c 50 -H 'Host: bobrovylog.ru' http://127.0.0.1/ | grep -E 'Complete requests|Non-2xx|Requests per second'
-Completed 100 requests
-Completed 200 requests
-Completed 300 requests
-Completed 400 requests
-Completed 500 requests
-Completed 600 requests
-Completed 700 requests
-Completed 800 requests
-Finished 800 requests
-Complete requests:      800
-Non-2xx responses:      759
-Requests per second:    257.60 [#/sec] (mean)
+--- нагрузочный тест (3000 запросов / 100 потоков) ---
+$ ab -n 3000 -c 100 -H 'Host: bobrovylog.ru' http://127.0.0.1/ 2>&1 | grep -E 'Complete requests|Non-2xx|Requests per second'
+Complete requests:      3000
+Requests per second:    14.27 [#/sec] (mean)
 
-$ tail -800 /var/log/nginx/default_access.log | awk '{print $8}' | sort | uniq -c
-     41 200
-    759 429
+$ tail -3000 /var/log/nginx/default_access.log | awk '{print $8}' | sort | uniq -c
+   2960 200
+      1 304
+      1 400
+      5 404
+      6 429
+     27 499
 
 $ grep -a 'limiting requests' /var/log/nginx/default_error.log | tail -2
-2026/12/02 16:15:51 [error] 55467#0: *969314 limiting requests, excess: 40.640 by zone "req_ip", client: 127.0.0.1, server: _, request: "GET / HTTP/1.0", host: "bobrovylog.ru"
-2026/12/02 16:15:51 [error] 55467#0: *969315 limiting requests, excess: 40.640 by zone "req_ip", client: 127.0.0.1, server: _, request: "GET / HTTP/1.0", host: "bobrovylog.ru"
+2026/12/02 16:40:20 [error] 15637#0: *970926 limiting requests, excess: 30.485 by zone "req_dyn", client: 127.0.0.1, server: _, request: "GET / HTTP/1.0", host: "bobrovylog.ru"
+2026/12/02 16:40:20 [error] 15631#0: *970927 limiting requests, excess: 30.485 by zone "req_dyn", client: 127.0.0.1, server: _, request: "GET / HTTP/1.0", host: "bobrovylog.ru"
 
 --- после теста ---
 $ for u in / /news/ /bitrix/admin/; do echo -n "$u -> "; curl -sS -o /dev/null -w '%{http_code}\n' -H 'Host: bobrovylog.ru' http://127.0.0.1$u; done
 / -> 200
 /news/ -> 200
 /bitrix/admin/ -> 200
+
+$ curl -sS -k -o /dev/null -w 'https://bobrovylog.ru/ -> %{http_code}\n' --max-time 10 https://bobrovylog.ru/
+https://bobrovylog.ru/ -> 200
 
