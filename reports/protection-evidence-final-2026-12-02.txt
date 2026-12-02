@@ -1,0 +1,88 @@
+SERVER: bobrovylog.ru / 62.213.48.144
+DATE:   02.12.2026 16:15 +07
+OS:     CentOS Linux release 7.9.2009 (Core)
+
+$ systemctl is-active fail2ban
+active
+
+$ fail2ban-client --version | head -1
+Fail2Ban v0.11.2
+
+$ fail2ban-client status
+Status
+|- Number of jail:	4
+`- Jail list:	nginx-botsearch, nginx-http-auth, nginx-limit-req, sshd
+
+$ fail2ban-client status nginx-limit-req
+Status for the jail: nginx-limit-req
+|- Filter
+|  |- Currently failed:	1
+|  |- Total failed:	28
+|  `- File list:	/var/log/nginx/error.log /var/log/nginx/stage_ssl_error.log /var/log/nginx/prodcheck_error.log /var/log/nginx/market_error.log /var/log/nginx/stage_error.log /var/log/nginx/default_error.log
+`- Actions
+   |- Currently banned:	0
+   |- Total banned:	1
+   `- Banned IP list:	
+
+$ nginx -T 2>/dev/null | grep -E 'limit_req_zone|limit_conn_zone|limit_req_status|limit_req zone|limit_conn conn_ip'
+    limit_req_zone $binary_remote_addr zone=req_ip:10m rate=20r/s;
+    limit_conn_zone $binary_remote_addr zone=conn_ip:10m;
+    limit_req_status 429;
+    limit_req zone=req_ip burst=40 nodelay;
+    limit_conn conn_ip 40;
+    limit_req zone=req_ip burst=40 nodelay;
+    limit_conn conn_ip 40;
+    limit_req zone=req_ip burst=40 nodelay;
+    limit_conn conn_ip 40;
+    limit_req zone=req_ip burst=40 nodelay;
+    limit_conn conn_ip 40;
+
+$ firewall-cmd --list-all
+public (active)
+  target: default
+  icmp-block-inversion: no
+  interfaces: eth0
+  sources: 
+  services: dhcpv6-client ssh
+  ports: 8070/tcp 80/tcp 443/tcp 8890/tcp 8891/tcp 8893/tcp 8894/tcp 5222/tcp 5223/tcp
+  protocols: 
+  masquerade: no
+  forward-ports: 
+  source-ports: 
+  icmp-blocks: 
+  rich rules: 
+	
+
+$ sysctl net.ipv4.tcp_syncookies net.ipv4.conf.all.rp_filter
+net.ipv4.tcp_syncookies = 1
+net.ipv4.conf.all.rp_filter = 1
+
+--- нагрузочный тест ---
+$ ab -n 800 -c 50 -H 'Host: bobrovylog.ru' http://127.0.0.1/ | grep -E 'Complete requests|Non-2xx|Requests per second'
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Completed 600 requests
+Completed 700 requests
+Completed 800 requests
+Finished 800 requests
+Complete requests:      800
+Non-2xx responses:      759
+Requests per second:    257.60 [#/sec] (mean)
+
+$ tail -800 /var/log/nginx/default_access.log | awk '{print $8}' | sort | uniq -c
+     41 200
+    759 429
+
+$ grep -a 'limiting requests' /var/log/nginx/default_error.log | tail -2
+2026/12/02 16:15:51 [error] 55467#0: *969314 limiting requests, excess: 40.640 by zone "req_ip", client: 127.0.0.1, server: _, request: "GET / HTTP/1.0", host: "bobrovylog.ru"
+2026/12/02 16:15:51 [error] 55467#0: *969315 limiting requests, excess: 40.640 by zone "req_ip", client: 127.0.0.1, server: _, request: "GET / HTTP/1.0", host: "bobrovylog.ru"
+
+--- после теста ---
+$ for u in / /news/ /bitrix/admin/; do echo -n "$u -> "; curl -sS -o /dev/null -w '%{http_code}\n' -H 'Host: bobrovylog.ru' http://127.0.0.1$u; done
+/ -> 200
+/news/ -> 200
+/bitrix/admin/ -> 200
+
