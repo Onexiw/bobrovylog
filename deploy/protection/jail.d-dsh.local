@@ -1,0 +1,39 @@
+[DEFAULT]
+banaction = firewallcmd-ipset
+banaction_allports = firewallcmd-ipset
+backend = auto
+bantime = 3600
+findtime = 600
+maxretry = 5
+ignoreip = 127.0.0.1/8 ::1 62.213.48.144
+
+[sshd]
+enabled = true
+port = ssh
+maxretry = 5
+bantime = 3600
+
+[nginx-limit-req]
+enabled = true
+filter = nginx-limit-req
+logpath = /var/log/nginx/*error.log
+maxretry = 20
+findtime = 60
+bantime = 1800
+action = firewallcmd-ipset[name=nginx-limit-req, port="http,https"]
+
+[nginx-botsearch]
+enabled = true
+filter = nginx-botsearch
+logpath = /var/log/nginx/*access*.log
+maxretry = 5
+findtime = 300
+bantime = 3600
+action = firewallcmd-ipset[name=nginx-botsearch, port="http,https"]
+
+[nginx-http-auth]
+enabled = true
+filter = nginx-http-auth
+logpath = /var/log/nginx/*error.log
+maxretry = 5
+bantime = 3600

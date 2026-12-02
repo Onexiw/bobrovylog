@@ -1,0 +1,67 @@
+=== СЕРВЕР bobrovylog.ru / 62.213.48.144 — защита (02.12.2026) ===
+
+--- 1. fail2ban ---
+active
+Fail2Ban v0.11.2
+  Status
+  |- Number of jail:	4
+  `- Jail list:	nginx-botsearch, nginx-http-auth, nginx-limit-req, sshd
+
+--- 2. nginx: rate limit / connection limit ---
+  44:    limit_req_zone $binary_remote_addr zone=req_ip:10m rate=20r/s;
+  45:    limit_conn_zone $binary_remote_addr zone=conn_ip:10m;
+  46:    limit_req_status 429;
+  52:    server_tokens off;
+  703:    limit_req zone=req_ip burst=40 nodelay;
+  704:    limit_conn conn_ip 40;
+  1038:    limit_req zone=req_ip burst=40 nodelay;
+  1039:    limit_conn conn_ip 40;
+  1068:    limit_req zone=req_ip burst=40 nodelay;
+  1069:    limit_conn conn_ip 40;
+  1148:    limit_req zone=req_ip burst=40 nodelay;
+  1149:    limit_conn conn_ip 40;
+
+--- 3. firewall (firewalld) ---
+  public (active)
+    target: default
+    icmp-block-inversion: no
+    interfaces: eth0
+    sources: 
+    services: dhcpv6-client ssh
+    ports: 8070/tcp 80/tcp 443/tcp 8890/tcp 8891/tcp 8893/tcp 8894/tcp 5222/tcp 5223/tcp
+    protocols: 
+    masquerade: no
+    forward-ports: 
+    source-ports: 
+    icmp-blocks: 
+    rich rules: 
+  	
+
+--- 4. sysctl (anti-flood) ---
+  net.ipv4.tcp_syncookies = 1
+  net.ipv4.conf.all.rp_filter = 1
+
+--- 5. провидер ---
+  AS29071 Sputnikovaya svyaz LLC (ООО «Спутниковая связь»), IP 62.213.48.144
+      100 200
+  /: 200
+  /news/: 200
+  /bitrix/admin/: 200
+
+--- 6. тест бана 192.0.2.55 ---
+Name: f2b-nginx-botsearch
+Type: hash:ip
+Revision: 4
+Header: family inet hashsize 1024 maxelem 65536 timeout 0
+ipv4 filter INPUT_direct 0 -p tcp -m multiport --dports http,https -m set --match-set f2b-nginx-botsearch src -j REJECT --reject-with icmp-port-unreachable
+
+--- 7. нагрузочный тест (ab, 800 запросов, 50 параллельно) ---
+  Complete requests:      800
+  Non-2xx responses:      758
+  Requests per second:    235.20 [#/sec] (mean)
+  --- коды ответов в access-логе ---
+       51 200
+      749 429
+  --- записи nginx о лимитах ---
+  2026/12/02 14:40:57 [error] 55468#0: *959732 limiting requests, excess: 40.800 by zone "req_ip", client: 127.0.0.1, server: _, request: "GET / HTTP/1.0", host: "bobrovylog.ru"
+  2026/12/02 14:40:57 [error] 55468#0: *959733 limiting requests, excess: 40.800 by zone "req_ip", client: 127.0.0.1, server: _, request: "GET / HTTP/1.0", host: "bobrovylog.ru"
